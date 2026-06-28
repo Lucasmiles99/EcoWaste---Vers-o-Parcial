@@ -1,0 +1,1 @@
+# EcoWaste---Vers-o-Parcial
